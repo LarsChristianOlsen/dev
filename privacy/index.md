@@ -2,4 +2,4 @@
 
 Pick a policy:
 
-- [Er det en firkant? (dansk)](/da/er-det-en-firkant)
+- [Er det en firkant? (dansk)](da/er-det-en-firkant)
